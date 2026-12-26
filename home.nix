@@ -41,14 +41,14 @@
   home = {
     username = "devildogdev";
     homeDirectory = "/home/devildogdev";
-    stateVersion = "26.05";
+    stateVersion = "26.11";
     sessionVariables = {
       LESSHISTFILE = "-";
       XDG_SESSION_TYPE = "wayland";
       XDG_CURRENT_DESKTOP = "river";
     };
     packages = with pkgs; [
-      swaybg
+      wbg
       waylock
       grim
       slurp
@@ -57,10 +57,12 @@
       zig
       wl-clipboard
       brightnessctl
+      playerctl
       gimp
+      libreoffice
       ffmpeg
       bitwarden-cli
-      cura-appimage
+      orca-slicer
       zip
       unzip
       ardour

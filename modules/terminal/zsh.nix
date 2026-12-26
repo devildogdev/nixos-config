@@ -17,7 +17,7 @@
       "PROMPT_SUBST"
     ];
     shellAliases = {
-      nrs = "sudo nixos-rebuild switch --flake ~/.nixos-config";
+      nrs = "sudo nixos-rebuild switch --flake ~/repos/nixos-config#hackpad";
     };
     envExtra = ''
       export GIT_PS1_SHOWDIRTYSTATE=true

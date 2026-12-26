@@ -42,9 +42,9 @@ Just fuzzy-find and launch. Nothing else.
 
 ### Browser
 
-[zen](https://zen-browser.app/)
+[firefox](https://www.mozilla.org/firefox/)
 
-Firefox, but better.
+The browser that just works.
 
 ### File Manager
 

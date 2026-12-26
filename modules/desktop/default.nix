@@ -21,7 +21,7 @@
       declare-mode = "passthrough";
       input = {
         "pointer-2-7-SynPS/2_Synaptics_TouchPad" = {
-          eventss = true;
+          events = true;
           accel-profile = "flat";
           pointer-accel = 1.0;
           tap = true;
@@ -86,7 +86,7 @@
       };
     };
     extraConfig = ''
-      swaybg -i ~/pics/wallpaper.jpg &
+      wbg ~/pics/wallpaper.jpg &
 
       for i in $(seq 1 9)
       do
@@ -121,7 +121,6 @@
     imv.enable = true;
     mpv.enable = true;
     obs-studio.enable = true;
-    onlyoffice.enable = true;
   };
 }
 

@@ -37,6 +37,7 @@
 
   security = {
     pam.services.waylock = {};
+    rtkit.enable = true;
     polkit = {
       enable = true;
       extraConfig = ''
@@ -53,7 +54,7 @@
 
           if (actions.indexOf(action.id) !== -1) {
             // Only allow for local, active sessions (not remote/SSH)
-            if (subject.isInGroup("wheel") && subject.isActive) {
+            if (subject.isInGroup("wheel") && subject.active) {
               return polkit.Result.YES;
             }
           }
@@ -86,6 +87,7 @@
 
   programs = {
     dconf.enable = true;
+    firefox.enable = true;
     git.enable = true;
     steam.enable = true;
     zsh.enable = true;
@@ -96,9 +98,6 @@
       "/share/zsh"
       "/share/applications"
       "/share/xdg-desktop-portal"
-    ];
-    systemPackages = [
-      inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];
   };
 
@@ -111,6 +110,6 @@
     };
   };
 
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }
 
